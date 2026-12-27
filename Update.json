@@ -1,15 +1,10 @@
 {
   "Version": "1.0",
-  "Notification": "Update v4",
+  "Notification": "Update Map Fam Đá",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
       "Link": "https://raw.githubusercontent.com/toolpvt/upnrohuyenthoaidamao/main/TOOLPVT.exe",
-      "Path": "\\"
-    },
-    {
-      "Name": "TOOL_UPSM.exe",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnrohuyenthoaidamao/main/TOOL_UPSM.exe",
       "Path": "\\"
     },
     {
