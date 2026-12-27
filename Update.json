@@ -1,25 +1,10 @@
 {
   "Version": "1.0",
-  "Notification": "Update TOOL UP TICK HỢP CHUYỂN SINH",
+  "Notification": "Update v2",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
       "Link": "https://raw.githubusercontent.com/toolpvt/upnrohuyenthoaidamao/main/TOOLPVT.exe",
-      "Path": "\\"
-    },
-    {
-      "Name": "TOOL_UPSM.exe",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnrohuyenthoaidamao/main/TOOL_UPSM.exe",
-      "Path": "\\"
-    },
-    {
-      "Name": "iditem.txt",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnrohuyenthoaidamao/main/iditem.txt",
-      "Path": "\\"
-    },
-    {
-      "Name": "mapid.txt",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnrohuyenthoaidamao/main/mapid.txt",
       "Path": "\\"
     }
   ]
