@@ -1,0 +1,2499 @@
+0: Áo vải 3 lỗ
+1: Áo sợi len
+2: Áo vải thô
+3: Áo vải dày
+4: Áo len Pico
+5: Áo giáp sắt
+6: Quần vải đen
+7: Quần sợi len
+8: Quần vải thô
+9: Quần vải dày
+10: Quần vải thô Pico
+11: Quần giáp sắt
+12: Rada cấp 1
+13: Đậu thần cấp 1
+14: Ngọc Rồng 1 sao
+15: Ngọc Rồng 2 sao
+16: Ngọc Rồng 3 sao
+17: Ngọc Rồng 4 sao
+18: Ngọc Rồng 5 sao
+19: Ngọc Rồng 6 sao
+20: Ngọc Rồng 7 sao
+21: Găng vải đen
+22: Găng sợi len
+23: Găng vải thô
+24: Găng thun đen
+25: Găng len Pico
+26: Găng sắt
+27: Giầy nhựa
+28: Giầy sợi len
+29: Giầy vải thô
+30: Giầy cao su
+31: Giầy nhựa Pico
+32: Giầy sắt
+33: Áo thun 3 lỗ
+34: Áo thun dày
+35: Quần thun đen
+36: Quần thun dày
+37: Găng vải dày
+38: Găng thun dày
+39: Giày nhựa đế dày
+40: Giày cao su đế dày
+41: Áo sợi gai
+42: Áo thun Pico
+43: Quần sợi gai
+44: Quần thun Pico
+45: Găng thun Pico
+46: Găng sợi gai
+47: Giầy sợi gai
+48: Giầy cao su Pico
+49: Áo thun thô
+50: Áo giáp đồng
+51: Quần thun thô
+52: Quần giáp đồng
+53: Găng thun thô
+54: Găng đồng
+55: Giầy cao su thô
+56: Giầy đồng
+57: Rada cấp 2
+58: Rada cấp 3
+59: Rada cấp 4
+60: Đậu thần cấp 2
+61: Đậu thần cấp 3
+62: Đậu thần cấp 4
+63: Đậu thần cấp 5
+64: Đậu thần cấp 6
+65: Đậu thần cấp 7
+66: Sách đấm Dragon lv1
+67: Sách đấm Dragon lv2
+68: Sách đấm Dragon lv3
+69: Sách đấm Dragon lv4
+70: Sách đấm Dragon lv5
+71: Sách đấm Dragon lv6
+72: Sách đấm Dragon lv7
+73: Đùi gà
+74: Đùi gà nướng
+75: Đùi heo Xayda
+76: Vàng
+77: Ngọc
+78: Đứa bé
+79: Sách đấm Demon lv1
+80: Sách đấm Demon lv2
+81: Sách đấm Demon lv3
+82: Sách đấm Demon lv4
+83: Sách đấm Demon lv5
+84: Sách đấm Demon lv6
+85: Truyện tranh
+86: Sách đấm Demon lv7
+87: Sách đấm Galick lv1
+88: Sách đấm Galick lv2
+89: Sách đấm Galick lv3
+90: Sách đấm Galick lv4
+91: Sách đấm Galick lv5
+92: Sách đấm Galick lv6
+93: Sách đấm Galick lv7
+94: Sách Kamejoko lv1
+95: Sách Kamejoko lv2
+96: Sách Kamejoko lv3
+97: Sách Kamejoko lv4
+98: Sách Kamejoko lv5
+99: Sách Kamejoko lv6
+100: Sách Kamejoko lv7
+101: Sách Masenko lv1
+102: Sách Masenko lv2
+103: Sách Masenko lv3
+104: Sách Masenko lv4
+105: Sách Masenko lv5
+106: Sách Masenko lv6
+107: Sách Masenko lv7
+108: Sách Antomic lv1
+109: Sách Antomic lv2
+110: Sách Antomic lv3
+111: Sách Antomic lv4
+112: Sách Antomic lv5
+113: Sách Antomic lv6
+114: Sách Antomic lv7
+115: Thái Dương Hạ San lv1
+116: Thái Dương Hạ San lv2
+117: Thái Dương Hạ San lv3
+118: Thái Dương Hạ San lv4
+119: Thái Dương Hạ San lv5
+120: Thái Dương Hạ San lv6
+121: Thái Dương Hạ San lv7
+122: Sách học Trị thương lv1
+123: Sách học Trị thương lv2
+124: Sách học Trị thương lv3
+125: Sách học Trị thương lv4
+126: Sách học Trị thương lv5
+127: Sách học Trị thương lv6
+128: Sách học Trị thương lv7
+129: Tái tạo năng lượng lv1
+130: Tái tạo năng lượng lv2
+131: Tái tạo năng lượng lv3
+132: Tái tạo năng lượng lv4
+133: Tái tạo năng lượng lv5
+134: Tái tạo năng lượng lv6
+135: Tái tạo năng lượng lv7
+136: Áo vải Kame
+137: Áo thun Kame
+138: Áo võ Kame
+139: Áo võ Goku
+140: Quần vải Kame
+141: Quần thun Kame
+142: Quần võ Kame
+143: Quần võ goku
+144: Găng vải Kame
+145: Găng thun Kame
+146: Găng võ Kame
+147: Găng võ goku
+148: Giày nhựa Kame
+149: Giày cao su Kame
+150: Giày võ kame
+151: Giày võ goku
+152: Áo choàng len
+153: Áo choàng thun
+154: Áo vải Pico
+155: Áo da Pico
+156: Quần len cứng
+157: Quần thun cứng
+158: Quần vải cứng Pico
+159: Quần vải mềm Pico
+160: Găng len cứng
+161: Găng thun cứng
+162: Găng vải Pico
+163: Găng da Pico
+164: Giày nhựa cứng
+165: Giày cao su cứng
+166: Giày da Pico
+167: Giày sắt Pico
+168: Áo giáp bạc
+169: Áo giáp vàng
+170: Áo lông Xayda
+171: Áo khoác Xayda
+172: Quần giáp bạc
+173: Quần giáp vàng
+174: Quần lông Xayda
+175: Quần da Xayda
+176: Găng bạc
+177: Găng vàng
+178: Găng lông Xayda
+179: Găng da Xayda
+180: Giày bạc
+181: Giày vàng
+182: Giày lông Xayda
+183: Giày da Xayda
+184: Rada cấp 5
+185: Rada cấp 6
+186: Rada cấp 7
+187: Rada cấp 8
+188: Vàng
+189: Vàng
+190: Vàng
+191: Cà chua
+192: Củ Cà Rốt
+193: Gói 10 viên Capsule
+194: Capsule Víp
+195: Siêu thánh thủy
+196: Avatar
+197: Avatar
+198: Avatar
+199: Avatar
+200: Avatar
+201: Avatar
+202: Avatar
+203: Avatar
+204: Avatar
+205: Avatar
+206: Avatar
+207: Avatar
+208: Avatar
+209: Avatar
+210: Avatar
+211: Nho tím
+212: Nho xanh
+213: Bùa Trí Tuệ
+214: Bùa Mạnh Mẽ
+215: Bùa Da Trâu
+216: Bùa Oai Hùng
+217: Bùa Bất Tử
+218: Bùa Dẻo Dai
+219: Bùa Thu Hút
+220: Đá lục bảo
+221: Đá Saphia
+222: Đá Ruby
+223: Đá Titan
+224: Đá thạch anh tím
+225: Mảnh đá vụn
+226: Bình nước phép
+227: Avatar VIP
+228: Avatar VIP
+229: Avatar VIP
+230: Áo bạc Goku
+231: Áo vàng Goku
+232: Áo da Calic
+233: Áo jean Calic
+234: Áo sắt Tron
+235: Áo đồng Tron
+236: Áo bạc Zealot
+237: Áo vàng Zealot
+238: Áo lông đỏ
+239: Áo siêu xayda
+240: Áo Kaio
+241: Áo lưỡng long
+242: Quần bạc Goku
+243: Quần vàng Goku
+244: Quần da Calic
+245: Quần jean Calic
+246: Quần sắt Tron
+247: Quần đồng Tron
+248: Quần bạc Zealot
+249: Quần vàng Zealot
+250: Quần lông đỏ
+251: Quần siêu Xayda
+252: Quần Kaio
+253: Quần lưỡng long
+254: Găng bạc Goku
+255: Găng vàng Goku
+256: Găng da Calic
+257: Găng jean Calic
+258: Găng sắt Tron
+259: Găng đồng Tron
+260: Găng bạc Zealot
+261: Găng vàng Zealot
+262: Găng lông đỏ
+263: Găng siêu Xayda
+264: Găng Kaio
+265: Găng lưỡng long
+266: Giày bạc Goku
+267: Giày vàng Goku
+268: Giày da Calic
+269: Giày jean Calic
+270: Giày sắt Tron
+271: Giày đồng Tron
+272: Giày bạc Zealot
+273: Giày vàng Zealot
+274: Giày lông đỏ
+275: Giày siêu Xayda
+276: Giày Kaio
+277: Giày lưỡng long
+278: Rada cấp 9
+279: Rada cấp 10
+280: Rada cấp 11
+281: Rada cấp 12
+282: Cải trang
+283: Cải trang
+284: Cải trang
+285: Cải trang
+286: Cải trang
+287: Cải trang
+288: Cải trang
+289: Cải trang
+290: Cải trang
+291: Cải trang
+292: Cải trang
+293: Gói 30 đậu thần cấp 1
+294: Gói 30 đậu thần cấp 2
+295: Gói 30 đậu thần cấp 3
+296: Gói 30 đậu thần cấp 4
+297: Gói 30 đậu thần cấp 5
+298: Gói 30 đậu thần cấp 6
+299: Gói 30 đậu thần cấp 7
+300: Kaioken lv1
+301: Kaioken lv2
+302: Kaioken lv3
+303: Kaioken lv4
+304: Kaioken lv5
+305: Kaioken lv6
+306: Kaioken lv7
+307: Quả cầu Kênh Khi lv1
+308: Quả cầu Kênh Khi lv2
+309: Quả cầu Kênh Khi lv3
+310: Quả cầu Kênh Khi lv4
+311: Quả cầu Kênh Khi lv5
+312: Quả cầu Kênh Khi lv6
+313: Quả cầu Kênh Khi lv7
+314: Hóa khỉ khổng lồ lv1
+315: Hóa khỉ khổng lồ lv2
+316: Hóa khỉ khổng lồ lv3
+317: Hóa khỉ khổng lồ lv4
+318: Hóa khỉ khổng lồ lv5
+319: Hóa khỉ khổng lồ lv6
+320: Hóa khỉ khổng lồ lv7
+321: Bom hi sinh lv1
+322: Bom hi sinh lv2
+323: Bom hi sinh lv3
+324: Bom hi sinh lv4
+325: Bom hi sinh lv5
+326: Bom hi sinh lv6
+327: Bom hi sinh lv7
+328: Makankosappo lv1
+329: Makankosappo lv2
+330: Makankosappo lv3
+331: Makankosappo lv4
+332: Makankosappo lv5
+333: Makankosappo lv6
+334: Makankosappo lv7
+335: Đẻ trứng lv1
+336: Đẻ trứng lv2
+337: Đẻ trứng lv3
+338: Đẻ trứng lv4
+339: Đẻ trứng lv5
+340: Đẻ trứng lv6
+341: Đẻ trứng lv7
+342: Vệ tinh trí lực
+343: Vệ tinh trí tuệ
+344: Vệ tinh phòng thủ
+345: Vệ tinh sinh lực
+346: Cân đẩu vân
+347: Phi Long
+348: Ván bay
+349: Cân đẩu vân VIP
+350: Phi Long VIP
+351: Ván bay VIP
+352: Đậu thần cấp 8
+353: Ngọc Rồng Vũ Trụ 1 Sao
+354: Ngọc Rồng Vũ Trụ 2 Sao
+355: Ngọc Rồng Vũ Trụ 3 Sao
+356: Ngọc Rồng Vũ Trụ 4 Sao
+357: Ngọc Rồng Vũ Trụ 5 Sao
+358: Ngọc Rồng Vũ Trụ 6 Sao
+359: Ngọc Rồng Vũ Trụ 7 Sao
+360: Ngọc Rồng Vũ Trụ
+361: Gói 10 Rađa dò ngọc
+362: Hóa thạch Ngọc Rồng
+363: Tháo cờ
+364: Cờ xanh
+365: Cờ đỏ
+366: Cờ tím
+367: Cờ vàng
+368: Cờ lục
+369: Cờ hồng
+370: Cờ cam
+371: Cờ đen
+372: Ngọc rồng 1 sao đen
+373: Ngọc rồng 2 sao đen
+374: Ngọc rồng 3 sao đen
+375: Ngọc rồng 4 sao đen
+376: Ngọc rồng 5 sao đen
+377: Ngọc rồng 6 sao đen
+378: Ngọc rồng 7 sao đen
+379: Máy dò Capsule kì bí
+380: Viên Capsule kì bí
+381: Cuồng nộ
+382: Bổ huyết
+383: Bổ khí
+384: Giáp Xên bọ hung
+385: Ẩn danh
+386: Nón Noel Xám
+387: Nón Noel Đỏ
+388: Nón Noel Xanh
+389: Nón Noel Xám
+390: Nón Noel Đỏ
+391: Nón Noel Xanh
+392: Nón Noel Xám
+393: Nón Noel Đỏ
+394: Nón Noel Xanh
+395: Hào Quang Sơ Cấp 1
+396: Thú cưỡi VIP
+397: Hào Quang Sơ Cấp 2
+398: Hào Quang Sơ Cấp 3
+399: Hào Quang Luyện Khí
+400: Đặt tên đệ tử
+401: Đổi đệ tử
+402: Nâng cấp kỹ năng 1 đệ tử
+403: Nâng cấp kỹ năng 2 đệ tử
+404: Nâng cấp kỹ năng 3 đệ tử
+405: Cải trang
+406: Cải trang
+407: Cải trang
+408: Cải trang
+409: Cải trang
+410: Cải trang
+411: Cải trang
+412: Avatar
+413: Avatar
+414: Avatar
+415: Avatar
+416: Avatar
+417: Avatar
+418: Avatar
+419: Avatar
+420: Avatar
+421: Cải trang
+422: Cải trang
+423: Cải trang
+424: Cải trang
+425: Cải trang
+426: Cải trang
+427: Cải trang
+428: Cải trang
+429: Cải trang
+430: Cải trang
+431: Cải trang
+432: Cải trang
+433: Cải trang
+434: Khiên năng lượng lv1
+435: Khiên năng lượng lv2
+436: Khiên năng lượng lv3
+437: Khiên năng lượng lv4
+438: Khiên năng lượng lv5
+439: Khiên năng lượng lv6
+440: Khiên năng lượng lv7
+441: Sao pha lê
+442: Sao pha lê
+443: Sao pha lê
+444: Sao pha lê
+445: Sao pha lê
+446: Sao pha lê
+447: Sao pha lê
+448: Cải trang
+449: Cải trang
+450: Cải trang
+451: Cải trang
+452: Cải trang
+453: Chiến thuyền Tennis
+454: Bông Tai Potara
+455: Cải trang
+456: Bình nước
+457: Thỏi vàng
+458: Cải trang
+459: Phiếu giảm giá
+460: Cục xương
+461: Cải trang
+462: Củ Cà Rốt VIP
+463: Thỏ đại ca
+464: Thỏ Bunma
+465: Bánh Trung Thu 1 trứng
+466: Bánh Trung Thu 2 trứng
+467: Lồng đèn Ông Sao
+468: Lồng đèn Cá chép
+469: Lồng đèn Kéo Quân
+470: Lồng đèn Ông trăng
+471: Lồng đèn Hội An
+472: Bánh Trung Thu Đặc Biệt
+473: Hộp bánh
+474: Sách Biến Sôcôla lv1
+475: Sách Biến Sôcôla lv2
+476: Sách Biến Sôcôla lv3
+477: Sách Biến Sôcôla lv4
+478: Sách Biến Sôcôla lv5
+479: Sách Biến Sôcôla lv6
+480: Sách Biến Sôcôla lv7
+481: Sách Liên hoàn lv1
+482: Sách Liên hoàn lv2
+483: Sách Liên hoàn lv3
+484: Sách Liên hoàn lv4
+485: Sách Liên hoàn lv5
+486: Sách Liên hoàn lv6
+487: Sách Liên hoàn lv7
+488: Sách Dịch Chuyển lv1
+489: Sách Dịch Chuyển lv2
+490: Sách Dịch Chuyển lv3
+491: Sách Dịch Chuyển lv4
+492: Sách Dịch Chuyển lv5
+493: Sách Dịch Chuyển lv6
+494: Sách Dịch Chuyển lv7
+495: Sách Thôi Miên lv1
+496: Sách Thôi Miên lv2
+497: Sách Thôi Miên lv3
+498: Sách Thôi Miên lv4
+499: Sách Thôi Miên lv5
+500: Sách Thôi Miên lv6
+501: Sách Thôi Miên lv7
+502: Sách Trói lv1
+503: Sách Trói lv2
+504: Sách Trói lv3
+505: Sách Trói lv4
+506: Sách Trói lv5
+507: Sách Trói lv6
+508: Sách Trói lv7
+509: Sách Huýt Sáo lv1
+510: Sách Huýt Sáo lv2
+511: Sách Huýt Sáo lv3
+512: Sách Huýt Sáo lv4
+513: Sách Huýt Sáo lv5
+514: Sách Huýt Sáo lv6
+515: Sách Huýt Sáo lv7
+516: Sôcôla
+517: Mở rộng hành trang
+518: Mở rộng rương đồ
+519: Cờ Kaiô
+520: Cờ Mabư
+521: Tự động luyện tập
+522: Bùa Đệ Tử
+523: Đậu thần cấp 9
+524: Cải trang
+525: Cải trang
+526: Cải trang
+527: Cải trang
+528: Cải trang
+529: Giáp Luyện Tập Cấp 1
+530: Giáp Luyện Tập Cấp 2
+531: Giáp Luyện Tập Linh Khí
+532: Quỷ Chim
+533: Kẹo giáng sinh
+534: Giáp Luyện Tập Trúc Cơ
+535: Giáp Luyện Tập Kim Đan
+536: Giáp Luyện Tập Nguyên Anh
+537: Hào Quang Sơ Cấp 5
+538: Hào Quang Trúc Cơ
+539: Hào Quang Trung Cấp 1
+540: Hào Quang Trung Cấp 2
+541: Hào Quang Trung Cấp 3
+542: Hào Quang Hóa Thần
+543: Hào Quang Trung Cấp 5
+544: Cải trang
+545: Cải trang
+546: Cải trang
+547: Cải trang
+548: Cải trang
+549: Cải trang
+550: Cải trang
+551: Cải trang
+552: Cải trang
+553: Hào Quang Trung Cấp 6
+554: Hào Quang Cao Cấp 1
+555: Áo Thần Linh
+556: Quần Thần Linh
+557: Áo Thần Namếc
+558: Quần Thần namếc
+559: Áo Thần Xayda
+560: Quần Thần Xayda
+561: Nhẫn Thần Linh
+562: Găng Thần Linh
+563: Giầy Thần Linh
+564: Găng Thần Namếc
+565: Giầy Thần Namếc
+566: Găng Thần Xayda
+567: Giầy Thần Xayda
+568: Trứng Đệ Tử 50%
+569: Hào Quang Cao Cấp 2
+570: Rương Gỗ
+571: Hào Quang Nguyên Anh
+572: Hào Quang Cao Cấp 4
+573: Rương Bạc
+574: Rương Vàng
+575: Cải trang
+576: Cải trang
+577: Cải trang
+578: Cải trang
+579: Đuôi khỉ
+580: Cải trang
+581: Cải trang
+582: Cải trang
+583: Cải trang
+584: Cải trang
+585: Hào Quang Kim Đan
+586: Cải trang
+587: Cải trang
+588: Cải trang
+589: Hào Quang Cao Cấp 6
+590: Bí kiếp
+591: Goku Yardrat Blue
+592: Cải trang Yardrat Trái Đất
+593: Cải trang Yardrat Nameck
+594: Cải trang Yardrat Saiyan
+595: Đậu thần cấp 10
+596: Hào Quang Chiến Thần 1
+597: Hào Quang Chiến Thần 2
+598: Avatar
+599: Avatar
+600: Avatar
+601: CT Hợp Thể
+602: CT Hợp Thể
+603: CT Hợp Thể
+604: Cải trang VIP
+605: Cải trang VIP
+606: Cải trang VIP
+607: Cải trang Chan Xư
+608: Cải trang Lão Cận
+609: Cải trang Xayda
+610: Hào Quang Chiến Thần 3
+611: Bản đồ Kho Báu
+612: Cải trang Arale
+613: Cải trang Gatchan
+614: Cải trang Obotchaman
+615: Cải trang
+616: Cải trang
+617: Cải trang
+618: CT Vua Hùng 5.0
+619: Hearts Siêu Cấp
+620: Siêu Thần Nameck
+621: Vegeta halloween
+622: Chú Rễ Vegeta
+623: Yamoshi
+624: Thần Ultra
+625: Vegito Pro
+626: Goku Prenium Pro
+627: Capsule quà tặng
+628: Goku Prenium Pro
+629: Cải trang Fide vàng
+630: Cải trang Frost 1
+631: Cải trang Frost 2
+632: Cải trang Frost 3
+633: Cải trang Píc
+634: Cải trang King kong
+635: Goku Prenium Pro3
+636: Bulma Váy Cưới
+637: Công Chúa Pan
+638: Bình chứa Commeson
+639: CT Hợp Thể
+640: CT Hợp Thể
+641: CT Hợp Thể
+642: Cải trang ma trơi
+643: Cải trang dơi nhí
+644: Cải trang bộ xương
+645: Cải trang bộ xương
+646: Cải trang bộ xương
+647: Cải trang Saibamen
+648: Hào Quang Chiến Thần 4
+649: Hào Quang Chiến Thần 5
+650: Áo Hủy Diệt
+651: Quần Hủy Diệt
+652: Áo Hủy Diệt
+653: Quần Hủy Diệt
+654: Áo Hủy Diệt
+655: Quần Hủy Diệt
+656: Nhẫn Hủy Diệt
+657: Găng Hủy Diệt
+658: Giầy Hủy Diệt
+659: Găng Hủy Diệt
+660: Giầy Hủy Diệt
+661: Găng Hủy Diệt
+662: Giầy Hủy Diệt
+663: Bánh Pudding
+664: Xúc xích
+665: Kem dâu
+666: Mì ly
+667: Sushi
+668: Hộp quà Tân thủ
+669: Hào Quang Chiến Thần 6
+670: Hào Quang Khuy Niết 1
+671: Bùa Trí Tuệ x3
+672: Bùa Trí Tuệ x4
+673: Cái nịt
+674: Đá ngũ sắc
+675: Vegeta Chú Rễ
+676: Picolo
+677: Vegito
+678: Vegito Blue
+679: Xeno Goteks
+680: Cục Tuyết
+681: Chuông Dẫn Tuần Lộc
+682: Avatar
+683: Avatar
+684: Avatar
+685: Avatar
+686: Avatar
+687: Avatar
+688: Avatar
+689: Avatar
+690: Avatar
+691: Quần đi biển
+692: Quần đi biển
+693: Quần đi biển
+694: Hào Quang Khuy Niết 2
+695: Hào Quang Khuy Niết 3
+696: Hào Quang Hắc Ám
+697: Hào Quang Tịnh Niết 2
+698: Hào Quang Toái Niết 1
+699: Giáp Luyện Tập Hóa Thần
+700: Ma Thạch
+701: Nhiên Liệu [ Sơ Cấp ]
+702: Giáp Diệt Thần VIP
+703: Giáp Chí Tôn VIP
+704: Hộp Quà Noel Bình Thường
+705: Hộp Quà Noel Đặc Biệt
+706: Bông Tuyết Nhỏ
+707: Giọt Nước Băng
+708: Tinh Thể Băng
+709: Hào Quang Toái Niết 2
+710: Cải trang
+711: Cải trang
+712: Hào Quang Long Thần
+713: Hộp Kim Bảo
+714: Hộp Huyết Bảo
+715: Ngà Voi
+716: Hồng Mao
+717: Cựa Gà
+718: Mũ Giải Phóng
+719: Cải trang
+720: Mảnh cải trang
+721: Phiếu giảm giá VIP
+722: Capsule hồng
+723: Búa Lao Động
+724: Cải trang
+725: Siêu thần thủy
+726: Mảnh giấy có chữ 'MA'
+727: Siêu thần thủy
+728: Siêu thần thủy
+729: Cải trang Hatchiyack
+730: Lõi Tuyết
+731: Chuông
+732: Dây
+733: Mây Ngũ Sắc
+734: Ngọc Thố
+735: Lồng đèn cá chép
+736: Mảnh Vua Lọ Đại Đế
+737: Mảnh Vua Ném Tuyết
+738: Karin Kid
+739: Bill Bí Ngô
+740: Lưỡi hái Thần Chết
+741: Cánh dơi Dracula
+742: Cải trang Caufila Dơi
+743: Chổi bay Phù Thủy
+744: Cột Nhà
+745: Bông tuyết
+746: Xe tuần lộc
+747: Cờ xanh dương
+748: Mảnh Chiến Binh Mùa Đông
+749: Mảnh Cá Chép Hóa Rồng
+750: Mảnh Thánh Uớc Rồng
+751: Mảnh Vua Tiền Tệ
+752: Bánh tét
+753: Bánh chưng
+754: Nón Chuột may mắn
+755: Nón Chuột may mắn
+756: Nón Chuột may mắn
+757: Mảnh Xuân Bính Ngọ
+758: Mảnh Chiến Thần Ném 
+759: Nâng cấp kỹ năng 4 đệ tử
+760: Cải trang VIP
+761: Avatar đeo khẩu trang
+762: Avatar đeo khẩu trang
+763: Avatar đeo khẩu trang
+764: Lá Cờ Việt Nam
+765: Cải trang Gohan Bư
+766: Cờ xám
+767: Cờ đen
+768: Cờ xanh lá
+769: Cờ xanh biển
+770: Cờ hồng
+771: Cờ cam
+772: Cờ vàng
+773: Cờ tím
+774: Cờ xanh dạ
+775: Cờ đỏ
+776: Khăn xanh lá
+777: Khăn xanh dương
+778: Khăn vàng
+779: Khăn tím
+780: Khăn nâu
+781: Khăn xám
+782: Khăn đỏ
+783: Khăn hồng
+784: Khăn xanh dạ
+785: Kiếm Vàng
+786: Thần Đao
+787: Gậy
+788: Mai rùa
+789: Giỏ Bơ
+790: Giỏ dưa hấu
+791: Giỏ củ cải trắng
+792: Giỏ cà rốt
+793: Giỏ chuối
+794: Hắc Tiển
+795: Ghế bay
+796: Hộp Capsule
+797: Bùa Trí Tuệ
+798: Bùa Mạnh Mẽ
+799: Bùa Da Trâu
+800: Lồng đèn Cô Vy
+801: Lồng đèn Con tàu
+802: Lồng đèn Con gà
+803: Lồng đèn Con bướm
+804: Lồng đèn Đôrêmon
+805: Nón thiên thần
+806: Rương Thẻ Chí Tôn
+807: Thẻ Chí Tôn  Hp [ Đặc Biệt ]
+808: Thẻ Chí Tôn  Ki [ Đặc Biệt ]
+809: Thẻ Chí Tôn Sức Đánh [ Đặc Biệt ]
+810: Giáp Luyện Tập Độ Kiếp
+811: Goku Noel [Đặc Biệt]
+812: Bulma
+813: Pan
+814: Ma trơi
+815: Hồn ma Goku
+816: Hồn ma Ca đíc
+817: Hồn ma Pôcôlô
+818: Capsule Halloween
+819: Gohan
+820: Vé quay ngọc đen
+821: Vé quay ngọc vàng
+822: Cây thông
+823: Túi quà
+824: Cải trang Noel
+825: Cải trang Noel
+826: Cải trang Noel
+827: Cải trang Noel
+828: Mảnh Khủng long [C]
+829: Mảnh Lợn lòi [C]
+830: Mảnh Quỷ đất [C]
+831: Mảnh Khủng long mẹ [C]
+832: Mảnh Lợn lòi mẹ [C]
+833: Mảnh Quỷ đất mẹ [B]
+834: Mảnh Thằn lằn bay [B]
+835: Mảnh Phi long [B]
+836: Mảnh Quỷ bay [B]
+837: Mảnh Lính độc nhãn [B]
+838: Mảnh Lính độc nhãn [A]
+839: Mảnh Sói xám [A]
+840: Mảnh Trung úy Trắng [A]
+841: Mảnh Ninja Áo Tím [A]
+842: Mảnh Trung úy Xanh Lơ [A]
+843: Cải trang Trâu vàng
+844: Cải trang Trâu đen
+845: Cải trang Trâu trắng
+846: Nón Trâu may mắn
+847: Nón Trâu may mắn
+848: Nón Trâu may mắn
+849: Pháo Thăng Thiên
+850: Ngọc Rồng Vạn Cổ 1S
+851: Ngọc Rồng Vạn Cổ 2S
+852: Cây trúc
+853: Cải trang Trâu Nâu
+854: Cải trang Trâu Nâu
+855: Cải trang Trâu Nâu
+856: Cải trang Trâu Đốm
+857: Cải trang Trâu Đốm
+858: Cải trang Trâu Đốm
+859: Mảnh Độc Nhãn [S]
+860: Cải trang Mị Nương
+861: Hồng ngọc
+862: Xin Hăng
+863: Super Broly Ego
+864: Ma Vương Ego
+865: Kiếm Z
+866: Avatar
+867: Avatar
+868: Avatar
+869: Hộp Quà 30/04
+870: Rương Ngọc Rồng Vạn Cổ
+871: Thẻ Đổi Điểm Sự Kiện
+872: Avatar Gohan 1
+873: Avatar Gohan 2
+874: Rùa con
+875: Cải trang Cadic
+876: Cải trang Gohan
+877: Cải trang Pocolo
+878: Cải trang Cooler vàng
+879: Cải trang Thống Chế Kilo
+880: Ma Vương Namek
+881: Hoàng Kim Chiến Đế
+882: Thần Phá Thiên
+883: Cải trang Black Gohan Rose
+884: Cải trang Hit
+885: Cải trang Lích Tên
+886: Ngọc Rồng Vạn Cổ 3S
+887: Ngọc Rồng Vạn Cổ 4S
+888: Ngọc Rồng Vạn Cổ 5S
+889: Ngọc Rồng Vạn Cổ 6S
+890: Ngọc Rồng Vạn Cổ 7S
+891: Ngòi pháo
+892: Thỏ xám
+893: Thỏ trắng
+894: Avatar
+895: Avatar
+896: Avatar
+897: Fire bird
+898: Cải trang Zamasu
+899: Bình X10 TNSM
+900: Đùi Gà Nướng
+901: Pháo Bông
+902: Cua Hấp Tửu
+903: Cơm Chiên
+904: Cải trang Black Goku SSJ White
+905: Cải trang Siêu Thần Trái Đất
+906: Cải trang Mighty Mask
+907: Cải trang Siêu thần Namếc
+908: Thiên Lôi Băng Vương
+909: Ma Ảnh Diệt Thế
+910: Ám Linh Ma Đế
+911: Cải trang Siêu Thần Xayda
+912: Cải trang Gohan áo xanh
+913: Cải trang Póc áo đỏ
+914: Cải trang Búp bê Arale
+915: Thuốc pháo
+916: Lính bảo vệ tam giác
+917: Lính bảo vệ vuông
+918: Lính bảo vệ tròn
+919: Búp bê
+920: Gậy Như Ý
+921: Bông Tai Porata Cấp 3
+922: Cải trang Goku Noel
+923: Cải trang Pico Noel
+924: Cải trang Radic Noel
+925: Ngọc rồng băng 1 sao
+926: Ngọc rồng băng 2 sao
+927: Ngọc rồng băng 3 sao
+928: Ngọc rồng băng 4 sao
+929: Ngọc rồng băng 5 sao
+930: Ngọc rồng băng 6 sao
+931: Ngọc rồng băng 7 sao
+932: bú
+933: Mảnh vỡ bông tai
+934: Mảnh hồn bông tai
+935: Đá xanh lam
+936: Tuần lộc nhí
+937: Cải trang Mabư Noel
+938: Cải trang Goku thời trang
+939: Cải trang Pôcôlô thời trang
+940: Cải trang Ca Đíc thời trang
+941: Nón Hổ vàng
+942: Hổ mập vàng
+943: Hổ mập trắng
+944: Hổ mập xanh
+945: Cải trang Goku Tarzan
+946: Nón Hổ trắng
+947: Nón Hổ xanh
+948: Cải trang Hổ vàng
+949: Vỏ pháo
+950: Nồi đất
+951: Cải trang Siêu Goku Tarzan
+952: Cải trang Hổ trắng
+953: Cải trang Hổ xanh
+954: Bó Hoa Hồng
+955: Bó Hoa Vàng
+956: Mảnh Đội trưởng Vàng [S]
+957: Cải trang Goku võ sĩ
+958: Cải trang Pôcôlô võ sĩ
+959: Cải trang Cađíc võ sĩ
+960: Cờ trắng
+961: Cờ đen
+962: Nồi Thịt Kho [Đã chín]
+963: Nồi Thịt Kho [Chưa chín]
+964: Sao pha lê
+965: Sao pha lê
+966: Trái bóng
+967: Hắc Ảnh Vương Giả
+968: Số 7 Goku
+969: Số 11 Gohan
+970: Số 6 Cađíc
+971: Số 2 Krilin
+972: Số 4 Thên Xin Hăng
+973: Số 10 Pôcôlô
+974: Số 1 Mabư
+975: Số 8 Biden
+976: Số 9 Quy lão Kamê
+977: Số 3 Poc
+978: Số 5 Pic
+979: Chi Chi Thánh Nữ
+980: Gohan Tối Thượng
+981: Pan Hào Khí
+982: Cúp vàng
+983: Cờ cổ động
+984: Goku Tối Thượng
+985: Cải trang Chill
+986: Cải trang Chill cấp 2
+987: Đá bảo vệ
+988: Mở rộng túi vàng
+989: ChiChi Siêu nhân
+990: Gohan Siêu nhân
+991: Pan Siêu nhân
+992: Nhẫn thời không sai lệch
+993: Giỏ thức ăn
+994: Vỏ ốc
+995: Cánh Tử thần
+996: Cá heo
+997: Con diều
+998: Diều rồng
+999: Mèo mun
+1000: Xiên cá
+1001: Phóng lợn
+1002: Gogeta AF SSJ5
+1003: Gohan Bãi Biển
+1004: Cánh Hào Khí
+1005: Xô cá xanh
+1006: Xô cá vàng
+1007: Ván lướt sóng
+1008: Gogeta SJ5 AF
+1009: Hào Quang Ultra Ego [ SSSR ]
+1010: Cải trang Áo vịt cam
+1011: Cải trang Áo trắng hoa
+1012: Cải trang Nón rơm mùa hè
+1013: Tru Tiên Kiếm
+1014: Hào Quang Tu Tiên
+1015: Ngọc rồng Siêu Cấp
+1016: Bích Lạc Đan
+1017: Thiên Mệnh Đan
+1018: Tẩy Tủy Đan
+1019: Tụ Linh Đan
+1020: Bồi Nguyên Đan
+1021: Búa Mjolnir
+1022: Búa Stormbreaker
+1023: Trunks Ver 4
+1024: Trunks Ver 5
+1025: Trunks Ver 6
+1026: Trunks Ver 7
+1027: Trunks
+1028: Hào Quang Cell Siêu  Cấp
+1029: Cửu Chuyển Hoàn Hồn Đan
+1030: Dưỡng Hồn Đan
+1031: Kháng Kiếp Đan
+1032: Luyện Thể Đan
+1033: Phá Cảnh Đan
+1034: Phục Ma Đan
+1035: Thiên Linh Đan
+1036: Chân Mệnh Cấp 0
+1037: Chân Mệnh Diệt Thần VIP
+1038: Chân Mệnh Nhật Nguyệt
+1039: Chân Mệnh Thiên [SS]
+1040: Chân Mệnh Huyền [S]
+1041: Chân Mệnh Cấp 0
+1042: Chân Mệnh Thần [SSR]
+1043: Chân Mệnh Cấp 0
+1044: Chân Mệnh Hóa Thần
+1045: Viêm Thú Cuồng Nộ
+1046: Pet Khỉ Bong Bóng
+1047: Lồng đèn lon
+1048: Áo Thiên Sứ Trái Đất
+1049: Áo Thiên Sứ Namek
+1050: Áo Thiên Sứ Xayda
+1051: Quần Thiên Sứ Trái Đất
+1052: Quần Thiên Sứ Namek
+1053: Quần Thiên Sứ Xayda
+1054: Găng Thiên Sứ Trái Đất
+1055: Găng Thiên Sứ Namek
+1056: Găng Thiên Sứ Xayda
+1057: Giầy Thiên Sứ Trái Đất
+1058: Giầy Thiên Sứ Namek
+1059: Giầy Thiên Sứ Xayda
+1060: Nhẫn Thiên Sứ Trái Đất
+1061: Nhẫn Thiên Sứ Namek
+1062: Nhẫn Thiên Sứ Xayda
+1063: Huyền Băng Thánh Tâm
+1064: Thiên Không Hộ Vệ
+1065: Lam Thần Diệt Giới
+1066: Mảnh Thiên Sứ (Áo)
+1067: Mảnh Thiên Sứ (Quần)
+1068: Mảnh Thiên Sứ (Giày)
+1069: Mảnh Thiên Sứ (Nhẫn)
+1070: Mảnh Thiên Sứ (Găng)
+1071: Công thức
+1072: Công thức
+1073: Công thức
+1074: Băng Liên
+1075: Huyết Tinh Thảo
+1076: Linh Chi
+1077: Long Huyết Thảo
+1078: Thanh Tâm Quả
+1079: Thông Linh Quả
+1080: Thăng Tiên Quả
+1081: Thất Tinh Hoa
+1082: Tẩy Tủy Hoa
+1083: Đá cầu vòng
+1084: Tử Vong Hoa
+1085: U Minh Thảo
+1086: Viêm Dương Thảo
+1087: Tanjiro
+1088: Inosuke Hashibira
+1089: Inosuke
+1090: Zenitsu
+1091: Nezuko
+1092: Gậy Quy Lão
+1093: Cải Trang Super Caulifla
+1094: Hào Quang Chiến Đế [ SSR ]
+1095: Hào Quang Chiến Thần [ SS ]
+1096: Hào Quang Chiến Hồn [ S ]
+1097: Khỉ 7 Faker
+1098: Black Goku
+1099: Cuồng Nộ Siêu Cấp
+1100: Bổ Huyết Siêu Cấp
+1101: Giáp Xên Siêu Cấp
+1102: Bổ Khí Siêu Cấp
+1103: Ẩn Danh Đặc Biệt
+1104: Mèo Kid Lân
+1105: Hộp đồ SKH thiên sứ
+1106: Thần Goku
+1107: Bí Ngô Halloween
+1108: Trứng Đệ Tử Baby UUB
+1109: Tử Vân
+1110: Mảnh Đấu Chiến Thắng Phật
+1111: Cải trang Cumber
+1112: Super Cumber 
+1113: Cải trang Kamioren
+1114: Cải trang Zeno
+1115: Cải trang Thần Zeno 1
+1116: Cải trang Thần Zeno 2
+1117: Cải trang Germa 1
+1118: Cải trang Germa 2
+1119: Cải trang Thần Zeno 3
+1120: Cải trang Goku Vô Cực
+1121: Huyền Nguyệt
+1122: Mảnh Sát Long
+1123: Mảnh Chiến Thần
+1124: Mảnh Kẻ Hủy Diệt
+1125: Hào Quang Chiến Thần 7
+1126: Vé Quay Vip
+1127: Hào Quang Namek Siêu  Cấp
+1128: Tiểu Linh
+1129: Bông Tai Porata Cấp 2
+1130: Hào Quang Siêu SAIYAN
+1131: Danh hiệu TOP 1 DONATE
+1132: Vé Tặng Hồng ngọc
+1133: Huyền Nguyệt
+1134: Cải trang Hearts
+1135: Kiếm Cửu Uyên
+1136: Kiếm Cửu Thiên
+1137: Nhẫn Thánh Khí
+1138: Nhẫn Thần Khí
+1139: Kiếm Đế Khí
+1140: Mảnh Thằn Lằn Lửa [SSSR]
+1141: Mảnh Mèo Gia Sư [SSSR]
+1142: Mảnh Pikachu [SSSR]
+1143: Mảnh Ếch Hạt Giống [SSSR]
+1144: Mảnh Rùa Nhi Đồng [SSSR]
+1145: Trunks Ultra
+1146: Trunks Ultra
+1147: Trunks Ultra
+1148: Trunks Ultra
+1149: Trunks Ultra
+1150: Trunks Ultra
+1151: Trunks Ultra
+1152: Vân Linh
+1153: Liệt Không
+1154: Tiểu Tiên
+1155: Ngọc Rồng Vũ Trụ 1s
+1156: Ngọc Rồng Vũ Trụ 2s
+1157: Ngọc Rồng Vũ Trụ 3s
+1158: Ngọc Rồng Vũ Trụ 4s
+1159: Ngọc Rồng Vũ Trụ 5s
+1160: Ngọc Rồng Vũ Trụ 6s
+1161: Ngọc Rồng Vũ Trụ 7s
+1162: Tử Viêm Long
+1163: Huyền Lân Vương
+1164: Tử Diệm
+1165: Bông Tai Porata Cấp 4
+1166: Lồng đèn Phượng Hoàng
+1167: Diệm Ngân
+1168: Xích Lân
+1169: Viêm Ảnh
+1170: Lôi Chấn Tử
+1171: Chiến Binh
+1172: Phong Thần
+1173: Dao Dao
+1174: Nguyệt Miêu
+1175: Chim Tím
+1176: Bạch Linh
+1177: Tiểu Ngọc
+1178: Tứ Long Cánh
+1179: Tử Long Hoàng
+1180: Thanh Linh
+1181: Tử Linh
+1182: Găng Thanos
+1183: Kiếm Thanos
+1184: Khỉ Ultra
+1185: U Minh
+1186: Linh Ảnh
+1187: Huyền Miêu
+1188: Mảnh Chiến Binh [SSR]
+1189: Mảnh Chiến Binh [SSR]
+1190: Mảnh Chiến Binh [SSR]
+1191: Mảnh Chiến Binh [SSR]
+1192: Gohan SSJ5
+1193: Hào quang goku
+1194: Hào quang Jiren
+1195: Mảnh Chiến Binh [SSR]
+1196: Tàng Ảnh
+1197: Nguyệt Ảnh
+1198: Huyết Ảnh
+1199: Christmas Pig
+1200: Thú cưỡi Tinh Lang Nha
+1201: Đá ngục tù
+1202: Ngọc Quang Thần Dực
+1203: Bạch Ngọc Tiên Dực
+1204: Cánh Phượng Xuân
+1205: Cánh Thất Sắc Thần Vũ
+1206: Tà Thiên Ma Chủ
+1207: Super Zamasu White
+1208: Cửu U Ma Tôn
+1209: Hào quang Gold
+1210: Bất phục
+1211: Nông Dân Chăm Chỉ
+1212: Đại Gia
+1213: Trùm Săn Boss
+1214: Hào Quang Thần Tiên Tỷ Tỷ
+1215: Bí kiếp tuyệt kỹ
+1216: Cánh Thiên Hỏa Vạn Sắc
+1217: Mảnh Thợ Ngọc
+1218: Phượng hoàng
+1219: King Kong Sành điệu
+1220: Poc Bikini 2026
+1221: Mảnh Ai Mà Xinh Thế
+1222: Mảnh Cần Thủ
+1223: Mảnh Tuổi Thơ
+1224: Pic Thợ lặn 2026
+1225: Ve sầu Sên
+1226: Ve sầu Sên Tiến hóa
+1227: Hổ lỏ xanh
+1228: Gậy phát sáng
+1229: Bọ Xít 7 màu
+1230: Bươm Bướm Lòe Loẹt
+1231: r
+1232: Mảnh Tinh ấn
+1233: Mảnh Nguyệt ấn
+1234: Mảnh Nhật ấn
+1235: Đá Pháp Sư
+1236: Bùa Tẩy Pháp Sư
+1237: Rương Pháp Sư
+1238: Hổ lỏ trắng
+1239: Hổ lỏ đỏ
+1240: Danh hiệu TOP Sức Mạnh
+1241: Đổi skill 4 Đệ tử
+1242: Chim Lửa
+1243: Danh hiệu Fan Cứng
+1244: Giáp Luyện Tập 11
+1245: Danh hiệu Trùm Cuối
+1246: Capsule khí GAS
+1247: Rồng Xanh
+1248: Búa Black Pink
+1249: Mèo
+1250: Weezing
+1251: HuTao Genshin Impact
+1252: Xiao Genshin Impact
+1253: Ayaka Genshin Impact
+1254: Lưỡi Hái Ma Quái
+1255: Danh hiệu Youtuber
+1256: Rùa Bay Bay
+1257: Mảnh Hutao [S]
+1258: Mảnh Xiao [S]
+1259: Mảnh Ayaka [S]
+1260: Mảnh Vegeta Xeno [SS]
+1261: Mảnh Vegeta Bãi Biển [SS]
+1262: Mảnh Coler Titan [SS]
+1263: Mảnh Goku Titan [SS]
+1264: Mảnh Vegeta Titan [SS]
+1265: Hào Quang Rồng Thần Namek
+1266: Sách Super Goku  7 ( Trái Đất )
+1267: Sách Super Goku  8 ( Trái Đất )
+1268: Piccolo Daimaku
+1269: Rương Ngọc Rồng Thường
+1270: Sách Super Goku  9 ( Trái Đất )
+1271: Sách Super Goku  10 ( Trái Đất )
+1272: Sách Super Picolo  7 ( Namek )
+1273: Tiên Ngư
+1274: 
+Dây Chuyền Cửu Uyên
+1275: Dây Chuyền Cửu Thiên
+1276: Quần Thánh Khí
+1277: Quần Thần Khí
+1278: Dây Chuyền Đế Khí
+1279: Vòng Tay Cửu Uyên
+1280: Vòng Tay Cửu Thiên
+1281: Găng Thánh Khí
+1282: Găng Thần Khí
+1283: Vòng Tay Đế Khí
+1284: Nhẫn Cửu Uyên
+1285: Nhẫn Cửu Thiên
+1286: Giày Thánh Khí
+1287: Giày Thần Khí
+1288: Vòng Tay Đế Khí
+1289: Ngọc Bội Cửu Uyên
+1290: Ngọc Bội Cửu Thiên
+1291: Áo Thánh Khí
+1292: Áo Thần Khí
+1293: Ngọc Bội Đế Khí
+1294: Thần Zamasu Tối Thượng
+1295: Goku Ultra Ego
+1296: Máy dò BOSS
+1297: Huyền Lân Long
+1298: Thái Cổ Huyền Quy
+1299: Cải Trang Goku SJJ3 ROSE
+1300: Chân Mệnh Linh Khí
+1301: Chân Mệnh Trúc Cơ
+1302: Chân Mệnh Kim Đan
+1303: Chân Mệnh Nguyên Anh
+1304: Chân Mệnh Cấp 5
+1305: Chân Mệnh Cấp 6
+1306: Chân Mệnh Cấp 7
+1307: Chân Mệnh Cấp 8
+1308: Chân Mệnh Cấp 9
+1309: Bình khí Gas
+1310: Cải trang Bé Quỳnh
+1311: Thiên Thần Xa Ngã
+1312: Tiên Nhân
+1313: Ái Linh Hoa
+1314: Thần Ai Cập VIP
+1315: Xu Hộ tống
+1316: Búa Gold
+1317: Tôm Chiên Xù
+1318: Đá Hoàng Kim
+1319: OG 73
+1320: Sách Super Picolo  8 ( Namek )
+1321: Cải trang Yazorobe
+1322: Nhẫn Thông Thiên
+1323: Danh hiệu Tuổi Thơ
+1324: Danh hiệu Thiếu Nhi
+1325: Danh hiệu Đại Thần
+1326: Danh hiệu Thiên Tử
+1327: Mảnh Áo Hủy Diệt
+1328: Mảnh Quần Hủy Diệt
+1329: Mảnh Găng Hủy Diệt
+1330: Mảnh Giày Hủy Diệt
+1331: Mảnh Nhẫn Hủy Diệt
+1332: Danh hiệu SET
+1333: Danh hiệu Trung Thu
+1334: Hộp đồ Thần linh
+1335: Hộp Tích Lũy 40M - 50M
+1336: Hộp Điểm Danh  VIP45 - 55
+1337: Goku Cận  Vô Cực [ S ]
+1338: Orange Picolo
+1339: Vua Sư Tử
+1340: Vegeta Hakai [ S ]
+1341: Vegeta Hakai [ SS ]
+1342: Vegeta Hakai [ SSR ]
+1343: Lồng đèn 5 cánh
+1344: Viêm Ma Cổ Tâm
+1345: Viêm Long
+1346: Thẻ gia hạn
+1347: Lồng đèn Rồng Đỏ
+1348: Lồng Đèn Ngôi Sao
+1349: Lồng Đèn Cá Chép
+1350: Rồng Lân Phun Lửa
+1351: Thỏ gõ Búa
+1352: Trống Ếch
+1353: Nguyệt Thần
+1354: Piccolo Ma Tôn
+1355: Piccolo Thiên Đế
+1356: Sách Super Picolo  9 ( Namek )
+1357: Sách Super Picolo  10 ( Namek )
+1358: Vegeta Hakai
+1359: Cần câu Gỗ
+1360: Cần câu Bạc
+1361: Cần câu Vàng
+1362: Cần câu Titan
+1363: Mồi câu cá
+1364: Cá trích
+1365: Cá đường xanh
+1366: Cá Green
+1367: Cá Blue
+1368: Cá Clownfish
+1369: Cá heo
+1370: Cá voi
+1371: Cá Moorish
+1372: Sao Vàng Lấp Lánh
+1373: Thần Mèo Karin
+1374: Hornet Mina
+1375: Scella
+1376: Linh thú Tím
+1377: Tiểu Thử 1
+1378: Huyết Kỵ Sỹ
+1379: Ác Linh
+1380: Huyền Phong
+1381: Diệp Trường Sinh
+1382: Bạch Vô Cực
+1383: Thú cưỡi Quỷ Đá
+1384: flag_bag
+1385: Rượi Vang 1971
+1386: Cuồng Bạo
+1387: Cải trang Toppo GOD
+1388: 
+1389: Bông Tai Potara Cấp 6
+1390: Dây Chuyền Khuy Niết
+1391: Vòng Tay Khuy Niết
+1392: Ma Trơi 
+1393: Ma Trơi [VIP]
+1394: Cánh Phi Vũ
+1395: Lồng đèn ma trơi
+1396: Nhẫn Khuy Niết
+1397: Tân Binh
+1398: Bông Tai Chiến Thần
+1399: Rương SKH VIP
+1400: Kim Cương
+1401: Áo Cửu Uyên
+1402: Quần Cửu Uyên
+1403: Giày Cửu Uyên
+1404: Găng Cửu Uyên
+1405: Nhẫn Cửu Uyên
+1406: Tề Thiên Đại Thánh
+1407: Rương SKH Cửu Uyên [Random]
+1408: Rồng đen 1 sao
+1409: Goku Saiyan 4
+1410: Vegeta Hallo Wenn
+1411: Gogeta SSJ4
+1412: Goku [ S ]
+1413: Goku [ SS ]
+1414: Ngọc Rồng 6 sao
+1415: Chó Shiba
+1416: Nakroth Thứ nguyên vệ thần
+1417: Mảnh Đại Thần
+1418: Mảnh Top Nhiệm Vụ
+1419: Mảnh Top Sức Mạnh
+1420: Mảnh Top Đại Gia
+1421: Mảnh Sứ Giả Vinh Hằng
+1422: Mảnh Đại Chiến Boss
+1423: Mảnh Phong Thần
+1424: Mảnh Võ Lâm Minh Chủ
+1425: Mảnh Vua Ngọc Rồng
+1426: Mảnh Kẻ Du Hành Vũ Trụ
+1427: Mảnh Nghệ Sĩ Nhân Dân
+1428: Mảnh Tài Lộc
+1429: Mảnh Dân Chơi Fa
+1430: Mảnh Trung Thu
+1431: Mảnh Trùm Gian Thương
+1432: Mảnh Key Vàng Admin
+1433: Mảnh Nguyên Thủy Thiên Tôn
+1434: Mảnh Kẻ Hủy Diệt May Mắn
+1435: Mảnh Em Sợ Ak
+1436: Mảnh Diệt Thần
+1437: Mảnh Long Thần
+1438: Mảnh Chí Tôn
+1439: Mảnh Thiên Đế
+1440: Mảnh Đế Vương
+1441: Goku [ SSS ]
+1442: Goku [ SSR ]
+1443: Thẻ gia hạn
+1444: Vé Tặng Hồng Ngọc
+1445: Bao Lì Xì
+1446: Kẹo giáng sinh
+1447: Lá dong
+1448: Lá chuối
+1449: Thịt heo
+1450: Thịt ba chỉ
+1451: Gia vị tổng hợp
+1452: Phụ gia tạo màu
+1453: Bánh Tét [Đã chín]
+1454: Bánh Tét [Chưa chín]
+1455: Bánh Chưng [Đã chín]
+1456: Bánh Chưng [Chưa chín]
+1457: Gạo nếp
+1458: Đỗ xanh
+1459: Trứng Đệ Tử Bư Mập
+1460: Hộp đồ hủy diệt
+1461: Danh hiệu Đại gia
+1462: Ông già Noel
+1463: Goku  [ SSSR ]
+1464: Dây Chuyền Chiến Thần
+1465: Bông băng Gold
+1466: ChiChi Noel
+1467: Songoku Noel
+1468: Vòng Tay Chiến Thần
+1469: Zamasu Zombie
+1470: Tết Nguyên Đán
+1471: Trùm Ve Chai
+1472: Namec Tối Thượng
+1473: Trái Đất Tối Thượng
+1474: Xayda Tối Thượng
+1475: Fan Nửa Mùa
+1476: Fan Cứng
+1477: Top Server
+1478: Bất Phục
+1479: Rương Sao Pha Lê
+1480: Sao Pha Lê [HP]
+1481: Sao Pha Lê [KI]
+1482: Sao Pha Lê [SD]
+1483: Nhẫn Vũ Trụ
+1484: Liễu Như Yên
+1485: Itachi
+1486: Avatar Đầu Lân
+1487: Avatar Đầu Lân
+1488: Avatar Đầu Lân
+1489: Avatar Đầu Lân (Khai nhãn)
+1490: Avatar Đầu Lân (Khai nhãn)
+1491: Avatar Đầu Lân (Khai nhãn)
+1492: Goku Vô Cực [ S ]
+1493: Goku Vô Cực [ SS ]
+1494: Goku Vô Cực [ SSR ]
+1495: Nhẫn Chiến Thần
+1496: Bông Tai Khải Thần
+1497: Hồng Long
+1498: Kim Long
+1499: Goku SSJ3
+1500: Goku Cận  Vô Cực [ SS ]
+1501: Goku Cận  Vô Cực [ SSR ]
+1502: Sen Hồng
+1503: Sen Vàng
+1504: Cỗ xe Hallowen
+1505: Xe Bí ngô
+1506: Bìa sách
+1507: Kìm bấm giấy
+1508: Bùa giám định
+1509: Cuốn sách cũ
+1510: Sách Tuyệt Kỹ Linh Khí
+1511: Sách Tuyệt Kỹ Trúc Cơ
+1512: Sách Tuyệt Kỹ Nguyên Anh
+1513: Sách Tuyệt Kỹ Kim Đan
+1514: Sách Tuyệt Kỹ Cấp 5
+1515: Sách Tuyệt Kỹ Hóa Thần
+1516: Trang sách cũ
+1517: Điểm chiến lực
+1518: Goku Evil 3
+1519: Goku Evil 2 
+1520: Black Goku Base
+1521: Black Goku SSJ
+1522: Black Goku SSJ3
+1523: Thần Zamasu
+1524: Cửu Vĩ Thần Miêu
+1525: Rương Sách Kỹ Năng
+1526: Hộp Cải trang Hit
+1527: Super Broly SSJ8
+1528: Super Broly SSJ9
+1529: Dây Chuyền Khải Thần
+1530: Vòng Tay Khải Thần
+1531: Ngộ Không
+1532: Thỏ Ngọc
+1533: Capsule 2024
+1534: Túi Vàng
+1535: Thẻ Visa
+1536: Nhẫn Khải Thần
+1537: Hộp SKH Hủy diệt
+1538: Hộp SKH Thần linh
+1539: Đỉnh Chiến Thần
+1540: Đỉnh Khuy Niết
+1541: Ác Linh Tà Ác
+1542: Ác Linh Một Mắt
+1543: Đồng Năng Động
+1544: Hỏa Thần Cửu Thiên
+1545: Lục Thần Cửu Thiên
+1546: Sát Thần Cửu Thiên
+1547: Trứng Đệ Tử Golden Frieza
+1548: Rương Siêu Anh Hùng
+1549: Mảnh Bông Vô Cực
+1550: Bông Tai Porata Cấp 1
+1551: Mèo Pháp Sư
+1552: Đỉnh Khải Thần
+1553: Sách Super Vegeta  7 ( Saiyan )
+1554: Huyết Vũ
+1555: Mèo Chiến Binh
+1556: Mèo Mun
+1557: Mèo Công Nghệ
+1558: Mèo loli
+1559: Trứng Đệ Tử Daisinkan Vô Cực
+1560: Sách Skill 10 Trái Đất [ 1 ]
+1561: Sách Skill 10 Trái Đất [ 2 ]
+1562: Sách Skill 10 Trái Đất [ 3 ]
+1563: Sách Skill 10 Trái Đất [ 4 ]
+1564: Sách Skill 10 Trái Đất [ 5 ]
+1565: Sách Skill 10 Trái Đất [ 6 ]
+1566: Sách Skill 10 Namek [ 1 ]
+1567: Sách Skill 10 Namek [ 2 ]
+1568: Sách Skill 10 Namek [ 3 ]
+1569: Sách Skill 10 Namek [ 4 ]
+1570: Sách Skill 10 Namek [ 5 ]
+1571: Sách Skill 10 Namek [ 6 ]
+1572: Sách Skill 10 Saiyan [ 1 ]
+1573: Sách Skill 10 Saiyan [ 2 ]
+1574: Sách Skill 10 Saiyan [ 3 ]
+1575: Sách Skill 10 Saiyan [ 4 ]
+1576: Sách Skill 10 Saiyan [ 5 ]
+1577: Sách Skill 10 Saiyan [ 6 ]
+1578: Rương Sự kiện Thường
+1579: Rương Sự Kiện VIP
+1580: Chiến Thần Broly VIP
+1581: Super Cumber 
+1582: Super Cumber 
+1583: Super Cumber 
+1584: Super Cumber 
+1585: Super Cumber 
+1586: Thần Vegeta
+1587: Thần Vegeta
+1588: Thần Vegeta
+1589: Thần Vegeta
+1590: Thần Vegeta
+1591: Thần Vegeta
+1592: Thần Vegeta
+1593: Goku Rose Prenium
+1594: Giỏ Kẹo Halloween Cam
+1595: Giỏ Kẹo Halloween Xanh
+1596: Giỏ Kẹo Halloween Đỏ
+1597: Giỏ Kẹo Halloween Tím
+1598: Chiến Tiên Broly [Đặc Biệt]
+1599: Goku Ultra
+1600: Goku Ultra
+1601: Goku Ultra
+1602: Goku Ultra
+1603: Goku Ultra
+1604: Goku Ultra
+1605: Goku Ultra
+1606: Thập Vĩ Thần Thụ
+1607: Nhất Vĩ Li Mao
+1608: Nhị Vĩ Ác Miêu
+1609: Firen Cute
+1610: Chiến Ma Broly VIP
+1611: Chìa khóa rương
+1612: Rương Đá Cửu Thiên Đặc Biệt
+1613: Đá Cửu Thiên [HP]
+1614: Đá Cửu Thiên [KI]
+1615: Đá Cửu Thiên [SD]
+1616: Broly Vô Song
+1617: Goku  [ S VIP ]
+1618: Gogeta Blue Noel
+1619: Gấu Panda
+1620: Cánh Viêm Đế
+1621: Cánh Thiên tử
+1622: Cánh Huyền Vũ
+1623: Cánh Tước Vương Chí Vũ
+1624: Cánh Hoàng Kim
+1625: Cánh Huyết Ma
+1626: Cánh Ma Ảnh
+1627: Cánh Tà Linh
+1628: Huyền Thiên Kiếm
+1629: Thanh Vân Kiếm
+1630: Cánh Black
+1631: Cánh Red
+1632: Thần Đao VIP
+1633: Pháo Xuân
+1634: Quạt Vip
+1635: Dù Tạo Tuyết
+1636: Gậy trượt
+1637: Thần Băng
+1638: Thần Lửa
+1639: Hồn Chiến Binh
+1640: U Linh Mộc Nhãn
+1641: Godzilla
+1642: King Kong
+1643: Trượng của Frieren
+1644: Xe Tăng
+1645: Goku Bay
+1646: Cánh Sấm Sét
+1647: Cánh Sấm Sét
+1648: Cá Nóc vàng
+1649: Cá Nóc trắng
+1650: Xích Diễm Phượng Hoàng
+1651: Cổ Viêm Phượng Hoàng
+1652: Capsule 9
+1653: Viêm Ảnh Hổ
+1654: Rồng Xanh
+1655: Khủng Long
+1656: Phi Thuyền
+1657: Chim Lửa
+1658: Rồng Lửa
+1659: Kim Giác Cự Thú
+1660: Ác Long
+1661: Rồng Xương
+1662: Ác Thú
+1663: Cá Vàng
+1664: Rồng Mini
+1665: Rồng Bảy Màu
+1666: Dơi Đột Biến
+1667: Bé Rồng
+1668: Sói Xanh
+1669: Sói Nâu
+1670: Chiến Kê
+1671: Goku  [ SS PRO ]
+1672: Kiếm Muramasa
+1673: Huyết Kiếm Muramasa
+1674: Đồ Long Đao
+1675: Goku  [ S PRO ]
+1676: Tam Vĩ Khổng Quy
+1677: Tứ Vĩ Hầu Tôn
+1678: Ngũ Vĩ Mã Ngư
+1679: Lục Vĩ Bạch Sên
+1680: Thất Vĩ Cương Trùng
+1681: Bát Vĩ Khổng Ngưu
+1682: Ngựa Chiến
+1683: Voi Chiến
+1684: Sách Super Kamejoko Cấp 1
+1685: Sách Super Kamejoko Cấp 2
+1686: Sách Super Kamejoko Cấp 3
+1687: Sách Super Kamejoko Cấp 4
+1688: Sách Super Kamejoko Cấp 5
+1689: Sách Super Kamejoko Cấp 6
+1690: Sách Super Kamejoko Cấp 7
+1691: Sách Super Kamejoko Cấp 8
+1692: Sách Super Kamejoko Cấp 9
+1693: Sách Ma Phong Ba Cấp 1
+1694: Sách Ma Phong Ba Cấp 2
+1695: Sách Ma Phong Ba Cấp 3
+1696: Sách Ma Phong Ba Cấp 4
+1697: Sách Ma Phong Ba Cấp 5
+1698: Sách Ma Phong Ba Cấp 6
+1699: Sách Ma Phong Ba Cấp 7
+1700: Sách Ma Phong Ba Cấp 8
+1701: Sách Ma Phong Ba Cấp 9
+1702: Sách Liên Hoàn Chưởng Cấp 1
+1703: Sách Liên Hoàn Chưởng Cấp 2
+1704: Sách Liên Hoàn Chưởng Cấp 3
+1705: Sách Liên Hoàn Chưởng Cấp 4
+1706: Sách Liên Hoàn Chưởng Cấp 5
+1707: Sách Liên Hoàn Chưởng Cấp 6
+1708: Sách Liên Hoàn Chưởng Cấp 7
+1709: Sách Liên Hoàn Chưởng Cấp 8
+1710: Sách Liên Hoàn Chưởng Cấp 9
+1711: Thánh Quang Kiếm
+1712: Hắc Tiển Tim Thương
+1713: Vegito Hắc Ám
+1714: Ma Tốc Độ Blue
+1715: Ma Tốc Độ Red
+1716: Ma Tốc Độ [Đặc Biệt]
+1717: Diệt Thiên Thương
+1718: Chó Địa Ngục
+1719: Bé Gấu cute
+1720: Gohan Bãi Biển
+1721: Gohan Tóc Vàng
+1722: Picolo Ultraman
+1723: Vegeta  Ultraman
+1724: Goku Ultraman
+1725: Gogeta Super
+1726: Buten
+1727: Goku SSJ4
+1728: Hào quang Blue
+1729: Gohan Beast
+1730: Goku Beast
+1731: Ngọc Thể Lực
+1732: Ngọc Hủy Diệt
+1733: Ngọc Bất Diệt
+1734: Piccolo Ma Tôn
+1735: Piccolo Chiến Thần
+1736: Hắc Nguyệt Đao
+1737: Dao Cùn
+1738: Gậy Như Ý
+1739: Sách Super Vegeta  8 ( Saiyan )
+1740: Goku
+1741: Picolo
+1742: Sách Super Vegeta  9 ( Saiyan )
+1743: Ma Thảo Thiên Tâm
+1744: Hằng Nga
+1745: Sách Phân Thân Cấp 1
+1746: Sách Phân Thân Cấp 2
+1747: Sách Phân Thân Cấp 3
+1748: Sách Phân Thân Cấp 4
+1749: Sách Phân Thân Cấp 5
+1750: Sách Phân Thân Cấp 6
+1751: Sách Phân Thân Cấp 7
+1752: Gogeta SSJ
+1753: Dược Lão
+1754: Huân Nhi
+1755: Tiêu Viêm
+1756: Gohan
+1757: Gohan SSJ 1
+1758: Hợp Thể C2
+1759: Hợp Thể C2
+1760: Hợp Thể C2
+1761: Hồn Đệ Tử Obito Lục Đạo
+1762: Thảo Dược Huyền Ma
+1763: Thảo Mộc Linh Ảnh
+1764: Thảo Dược U Linh
+1765: Linh Thảo Ma Vương
+1766: Thần Thảo Cổ Nguyệt
+1767: Vegito Ultra
+1768: Thảo Mộc Trường Sinh
+1769: Rương Đá Cửu Uyên
+1770: Đá Cửu Uyên [HP]
+1771: Đá Cửu Uyên [KI]
+1772: Đá Cửu Uyên [SD]
+1773: Bánh Trung Thu 1 trứng [New]
+1774: Bánh Trung Thu 2 trứng [New]
+1775: Bánh trung thu Gà quay [New]
+1776: Bánh trung thu thập cẩm [New]
+1777: Sách Diệt Thần
+1778: Sách Tuyệt Kỹ Độ Kiếp
+1779: Sách Chí Tôn VIP
+1780: Trunks Tương Lai
+1781: Thần Goku Prenium
+1782: Rương Ngọc Rồng Băng
+1783: Xicor SSJ 5
+1784: Hammel
+1785: Hammel
+1786: Hammel
+1787: Xu Cửu Uyên
+1788: Hộp Quà Tân Thủ
+1789: Hammel
+1790: Hammel
+1791: Hổ ốm xanh
+1792: Lân Vui Vẻ
+1793: Minions
+1794: Cua Cục Súc
+1795: Trâu Già
+1796: Vé Tặng Coin
+1797: Hổ ốm vàng
+1798: Rada Vũ Trụ
+1799: Rada Vũ Trụ VIP
+1800: Hổ ốm trắng
+1801: Túi Mù Sò Ngủ Sắc
+1802: Túi Mù Đá Hoàng Kim
+1803: Tuần Lộc Vui Vẻ
+1804: Dơi Nhí
+1805: SSJ Omega
+1806: Thỏ Siêu Cấp
+1807: Lord Namek
+1808: Xayda God
+1809: Black Goku Xeno Base
+1810: Lông khỉ xanh
+1811: Cánh đỏ
+1812: Rương Ngọc Rồng Vũ Trụ
+1813: Huyết Nhãn Thạch
+1814: Thủy Linh Châu
+1815: Ngọc Khởi Sinh
+1816: Ngọc Sinh Khí
+1817: Ngọc Chiến Lực
+1818: Hắc Nguyệt Thần
+1819: Tu La Huyết Dực
+1820: Bát Giới Siêu Cấp
+1821: Black Goku Xeno SSJ
+1822: Cửu Thiên Phong Dực
+1823: Goku Premium
+1824: Goku Tà Ác Tóc Đen
+1825: Goku Tà Ác Tóc Vàng
+1826: Goku Tà Ác Tóc Xanh
+1827: Goku Tà Ác Tóc Tím
+1828: Black Goku Xeno SSJ3
+1829: Hammel
+1830: Voi Prenium
+1831: Gà Prenium
+1832: Ngựa Prenium
+1833: Linh Vật Euro
+1834: Trunks Ultra
+1835: Trunks
+1836: Trunks
+1837: Trunks
+1838: Trunks
+1839: Ly Nước Mía Khổng Lồ
+1840: Ly Nước Mía Thơm
+1841: Ly nước mía sầu riêng
+1842: Cục Đá
+1843: Khúc Mía
+1844: Gohan Ultra
+1845: Gohan Ultra Prenium
+1846: Bunlma đi biển
+1847: Vegeta đi biển
+1848: Alien Robot
+1849: Đậu thần xanh [CSBD]
+1850: Đậu thần tím [CSBD]
+1851: Đậu thần đỏ [CSBD]
+1852: Thẻ tăng sức đánh level 1 [CSBD]
+1853: Thẻ tăng sức đánh level 2 [CSBD]
+1854: Thẻ tăng sức đánh level 3 [CSBD]
+1855: Thẻ tăng HP [CSBD]
+1856: Thẻ tăng KI [CSBD]
+1857: Thẻ gọi boss [CSBD]
+1858: Tiểu Thư ChiChi
+1859: Bulma Thám Hiểm
+1860: Vợt cá nước ngọt [Thường]
+1861: Vợt cá nước mặn [Vip]
+1862: Mảnh Hồn Quỷ
+1863: Mảnh Lửa Diệt Ma
+1864: Mảnh Ấn Ma
+1865: Hồn Quỷ
+1866: Lửa Diệt Ma
+1867: Ấn Ma
+1868: Mảnh Ấn Tử
+1869: Mảnh Ấn Phong
+1870: Mảnh Ấn Hỏa
+1871: Mảnh Ấn Lôi
+1872: Mảnh Ấn Ánh Sáng
+1873: Ấn Diệt Ma
+1874: Mảnh Siêu Thần 1
+1875: Mảnh Siêu Thần 2
+1876: Mảnh Siêu Thần 3
+1877: Mảnh Siêu Thần 4
+1878: Mảnh Siêu Thần 5
+1879: Gogeta Ultra 1
+1880: Goku Ultra
+1881: Vegeta Ultra
+1882: Chiến Binh Blue
+1883: Gogeta Ultra 2
+1884: Gogeta Ultra 3
+1885: Gogeta Ultra 4
+1886: Gogeta Ultra 5
+1887: Chiến Binh Pink
+1888: Trứng Đệ
+1889: Trứng Đệ
+1890: Trứng Đệ
+1891: Trứng Đệ
+1892: Trứng Đệ
+1893: Chiến Binh Purple 
+1894: Chiến Binh Yellow
+1895: Sách Super Vegeta  10 ( Saiyan )
+1896: 
+1897: Máy Dò BOSS VIP
+1898: Trái Đất Ultra 
+1899: Nameck Ultra 
+1900: Goku Ultra
+1901: Áo Cửu Uyên
+1902: Quần Cửu Uyên
+1903: Giày Cửu Uyên
+1904: Găng Cửu Uyên
+1905: Mũ Cửu Uyên
+1906: Gohan SSJ 3
+1907: Naruto
+1908: Obito Lục Đạo
+1909: Obito
+1910: Liệt Viêm Thần Dực
+1911: Cánh Thiên Thần
+1912: Cá Chà Bặc
+1913: Cổ Thần
+1914: Gohan SSJ 2
+1915: Thú Hăc Ám
+1916: Samehada
+1917: Quạt Gunbai
+1918: Rồng Phong Lam
+1919: Liệt Hỏa Long
+1920: Diệm Thiên Long
+1921: Xích Diệm Long
+1922: Cổ Thần Long
+1923: Áo Cửu Thiên
+1924: Quần Cửu Thiên
+1925: Giày Cửu Thiên
+1926: Găng Cửu Thiên
+1927: Khiên Cửu Thiên
+1928: Hỏa Long Hủy Diệt
+1929: Thú Cưỡi Pokemon
+1930: Cup150
+1931: Dream
+1932: Exciter 155
+1933: Satria 150
+1934: Chiến Thần Vô Song
+1935: Bạo Long Chi Tôn
+1936: Cửu Thiên Hắc Long
+1937: Diệt Thế Long Vương
+1938: Thiên Long Thánh Vương
+1939: Tiên Kiếm
+1940: Cửu Thiên Lôi Tôn
+1941: Chiến Binh 1
+1942: Chiến Binh 2
+1943: Chiến Binh 3
+1944: Bông Tai Cửu Uyên
+1945: Bông Tai Cửu Thiên
+1946: Bông Tai Potara Cấp 5
+1947: Chiến Binh 4
+1948: Áo Cửu Thiên
+1949: Quần Cửu Thiên
+1950: Giày Cửu Thiên
+1951: Găng Cửu Thiên
+1952: Nhẫn Cửu Thiên
+1953: Áo Vô Song
+1954: Quần Vô Song
+1955: Giày Vô Song
+1956: Găng Vô Song
+1957: Nón Vô Song
+1958: Áo Cửu Thiên
+1959: Quần Cửu Thiên
+1960: Giày Cửu Thiên
+1961: Găng Cửu Thiên
+1962: Nón Cửu Thiên
+1963: Thằn Lằn Lửa
+1964: Musha 
+1965: Kochiro
+1966: Quả Cầu Pokemon
+1967: Mèo Gia Sư
+1968: Mão Nhị
+1969: Ếch Hạt Giống	
+
+1970: Rùa Nhi Đồng
+1971: Pikachu
+1972: Rương SKH Cửu Thiên Đặc Biệt
+1973: Áo Cửu Thiên Đặc Biệt
+1974: Quần Cửu Thiên Đặc Biệt
+1975: Giày Cửu Thiên Đặc Biệt
+1976: Găng Cửu Thiên Đặc Biệt
+1977: Nhẫn Cửu Thiên Đặc Biệt
+1978: Rương SKH Cửu Thiên Tùy Chọn
+1979: Broly Ver2
+1980: Broly Bán Thần
+1981: Broly Siêu Thần
+1982: CT Lý Tiểu Nương
+1983: Pet Rắn CuTe
+1984: Thủy Thanh Long
+1985: Đại Thánh
+1986: Áo đế vương [CSBD]
+1987: Quần đế vương [CSBD]
+1988: Giày đế vương [CSBD]
+1989: Găng đế vương [CSBD]
+1990: Nhẫn đế vương [CSBD]
+1991: Broly Ver2 [CSBD]
+1992: Broly Ver1 [CSBD]
+1993: Cánh Thiên Tử  [CSBD]
+1994: Cánh Thiên Sứ  [CSBD]
+1995: Chiến Binh
+1996: Trái Đất Tối Thượng
+1997: Vegeta SSJ God
+1998: Goku SSJ
+1999: Porata Chiến Thần [ Đặc Biệt ]
+2000: Rương SKH Trái Đất
+2001: Rương SKH Namec
+2002: Rương SKH Xayda
+2003: Hộp đồ hủy diệt trái đất
+2004: Hộp đồ hủy diệt Xayda
+2005: Hộp đồ hủy diệt Namec
+2006: Giấy Đổi Tên
+2007: Demigra
+2008: Cải trang Bill
+2009: Cải trang Whis
+2010: Cải trang Champa
+2011: Black Gogeta Rose
+2012: Pan Vui Xuân
+2013: Vịt Vàng
+2014: Thỏ Cung Trăng
+2015: Pegasus
+2016: Lục Cầm
+2017: Hồn Ma Dr.Slump
+2018: Mèo Phù Thủy
+2019: Thiên Thần Tuyết
+2020: Dơi Huyết Nhí
+2021: Linh thú Chibi
+2022: Ác Linh Nhí
+2023: Kị Sĩ Rồng
+2024: Chiến Binh 5
+2025: Bùa Đệ
+2026: Chiến Binh 6
+2027: Capsule Vàng [ TOP 1 ]
+2028: Capsule Bạc [ TOP 2 ]
+2029: Capsule Đồng [ TOP 3 ]
+2030: Cánh Huyền Điểu
+2031: Chiến Binh 7
+2032: Vegeta Saiyan 4
+2033: Zeno Xayda
+2034: Bạch Tuột
+2035: Black Rose
+2036: Black Goku
+2037: CT Vua Hùng 5.0
+2038: CT Thủy Tinh 5.0
+2039: CT Sơn Tinh 5.0
+2040: CT Mị Hoàng Kim
+2041: Giáo Thủy Tinh
+2042: Rìu Sơn Tinh
+2043: Bé Rồng 1 Sao
+2044: Bé Rồng 2 Sao
+2045: Bé Rồng 3 Sao
+2046: Bé Rồng 4 Sao
+2047: Bé Rồng 5 Sao
+2048: Bé Rồng 6 Sao
+2049: Bé Rồng 7 Sao
+2050: Khỉ Cấp 1
+2051: Khỉ Cấp 2
+2052: Khỉ Cấp 3
+2053: Khỉ Cấp 4
+2054: Khỉ Cấp 5
+2055: Khỉ Cấp 6
+2056: Khỉ Cấp 7
+2057: Mabuu
+2058: Vegeta Base
+2059: Vegeta Blue Siêu Cấp
+2060: Vegeta SSJ
+2061: Vegeta SSJ 2
+2062: Majin Vegeta
+2063: Vegeta SSJ 3
+2064: CT Majin Form
+2065: CT Majin Form Siêu Cấp
+2066: CT Android 21 Tiến Sĩ
+2067: Gogeta Ultra
+2068: Diệt Thần
+2069: Xúc Xích
+2070: Phô Mai Que
+2071: Mì KaraMen
+2072: Hộp Mù Bé Ba
+2073: Cá Mập Cute
+2074: Baby Panda
+2075: Baby Rabbit
+2076: Baby Dino
+2077: Baby Secret
+2078: CT Khỉ
+2079: CT Baby Vegeta
+2080: Xenno Gotenks
+2081: Xenno Gotenks SSJ 1
+2082: Xenno Gotenks SSJ 2
+2083: Xenno Gotenks SSJ 3
+2084: Cooler Titan
+2085: Vegeta Xeno
+2086: Áo Cửu Thiên
+2087: Quần Cửu Uyên Đặc Biệt
+2088: Giày Cửu Uyên Đặc Biệt
+2089: Găng Cửu Uyên Đặc Biệt
+2090: Nhẫn Cửu Uyên Đặc Biệt
+2091: Hộp Sự Kiện VIP
+2092: Hộp Sự Kiện Thường
+2093: Rương SKH Cửu Uyên Đặc Biệt
+2094: Cánh Cửu Thiên
+2095: Cánh Tinh Thần
+2096: Cánh Nhật Nguyệt
+2097: 
+2098: CT Gohan
+2099: Black Fide
+2100: CT Goku Tối Thượng
+2101: CT Goku SSJ4
+2102: Bó Hoa Tri Ân
+2103: Thiệp Chúc Mừng
+2104: Chuông Vàng
+2105: Hộp quà 20/11
+2106: Hộp quà 20/11 Đặc Biệt
+2107: Hắc Long Huyết Kiếm
+2108: Mảnh Tấm Lòng Tri Ân
+2109: Mảnh Tôn Sư Trọng Đạo
+2110: Mảnh Ân Sư Vĩnh Cửu
+2111: Thiên Dực Thánh Kiếm
+2112: Tử Lôi Phá Thiên
+2113: Băng Phách Cự Kiếm
+2114: Thanh Long Trấn Thiên
+2115: Phượng Hoàng Xích Diễm
+2116: U Minh Liệt Không
+2117: Nguyệt Ảnh Thiên Trảm
+2118: Dung Nham Bá Vương
+2119: Đế Thiên Tinh Kiếm
+2120: Lam Thương Hiệp
+2121: Tử Kiếm Du Hiệp
+2122: Thanh Y Kiếm Khách
+2123: Đào Hoa Thiếu Nữ
+2124: Lam Y Hồ Tiên
+2125: Ngân Giáp Kiếm Sĩ
+2126: Huyền Nón Lãng Khách
+2127: Bích Lam Kiếm Chủ
+2128: Mặc Y Công Tử
+2129: Bạch Vũ Tiên Nữ
+2130: Ngân Phong Đao Khách
+2131: Ngọc Hoàn Tiên Tử
+2132: Lam Nón Hành Giả
+2133: Băng Giáp Tiểu Hiệp
+2134: Nguyệt Hoa Tiên Nữ
+2135: Lam Vân Song Đồng
+2136: Bích Hải Tiên Quân
+2137: Ngân Vũ Pháp Sư
+2138: Tuyết Miêu Kiếm Khách
+2139: Bạch Y Trúc Khách
+2140: Huyền Trúc Kiếm Tiên
+2141: Ngọc Điệp Tiên Nữ
+2142: Điêu Thuyền Công Chúa
+2143: Tử Vân Kiếm Tiên
+2144: Lam Hồ Thiếu Nữ
+2145: Băng Lam Du Khách
+2146: Xích Đồng Quyền Sĩ
+2147: Kim Cung Thiếu Nữ
+2148: Hoàng Y Võ Sĩ
+2149: Nâu Y Lãng Khách
+2150: Hoàng Giáp Đao Khách
+2151: Kim Linh Đồng Tử
+2152: Ngân Luân Võ Sư
+2153: Kim Cân Hành Giả
+2154: Hoàng Sa Chiến Tướng
+2155: Bạch Phát Kiếm Sư
+2156: Lam Kim Công Tử
+2157: Kim Diệp Tiên Tử
+2158: Hoàng Bào Thuật Sĩ
+2159: Sa Mạc Tiểu Thư
+2160: Hỏa Hồ Tiên Nữ
+2161: Kim Dương Đạo Sĩ
+2162: Xích Y Trưởng Lão
+2163: Kim Liên Thánh Nữ
+2164: Nhật Luân Pháp Sư
+2165: Kim Vũ Cung Chủ
+2166: Hoàng Hoa Đồng Tử
+2167: Kim Quan Thiên Sư
+2168: Kim Giáp Hộ Vệ
+2169: Xích Kim Đao Tướng
+2170: Kim Vũ Chiến Tướng
+2171: Hoàng Điệp Tiên Nữ
+2172: Xích Hồ Tiểu Hiệp
+2173: Bạch Phát Hồng Y
+2174: Ngân Lang Đao Khách
+2175: Xích Y Kiếm Khách
+2176: Hồng Bào Pháp Sư
+2177: Hồng Y Song Kiếm
+2178: Đào Hồng Tiểu Thư
+2179: Hỏa Diệm Ma Nữ
+2180: Hồng Liên Nữ Vương
+2181: Xích Ngân Chiến Giáp
+2182: Hắc Hồng Liệp Thủ
+2183: Hồng Y Kiếm Nữ
+2184: Huyết Giáp Chiến Sĩ
+2185: Xích Bào Kiếm Chủ
+2186: Huyết Ảnh Kiếm Vương
+2187: Hồng Phiến Công Tử
+2188: Xích Vũ Đạo Sĩ
+2189: Bạch Hồng Tiên Sư
+2190: Chiến Tướng Lữ Bố
+2191: Hồng Liên Đồng Tử
+2192: Hắc Nón Đao Khách
+2193: Xích Phong Ma Kiếm
+2194: Hồng Linh Song Hoàn
+2195: Huyết Ngọc Pháp Sư
+2196: Hỏa Kim Du Hiệp
+2197: Xích Diệm Công Tử
+2198: Hồng Hồ Tiên
+2199: Huyết Châu Đạo Sĩ
+2200: Lục Y Linh Miêu
+2201: Thanh Nang Trưởng Lão
+2202: Hắc Lục Kiếm Khách
+2203: Bích Phong Kiếm Sĩ
+2204: Thanh Hồ Lão Tửu
+2205: Trúc Diệp Đồng Tử
+2206: Lục Giáp Liệp Thủ
+2207: Mặc Trúc Công Tử
+2208: Bích Long Kiếm Chủ
+2209: Sơn Lâm Hộ Vệ
+2210: Lục Bào Pháp Sư
+2211: Thanh Nón Du Hiệp
+2212: Bích Diệp Tiên Nữ
+2213: Thanh Phong Đạo Sĩ
+2214: Mộc Linh Chiến Tướng
+2215: Bích Thương Kiếm Sư
+2216: Thanh Vũ Tiên Quân
+2217: Liễu Diệp Tiên Tử
+2218: Bích Xà Linh Nữ
+2219: Hoàng Lục Công Chúa
+2220: Trúc Phiến Tiên Quân
+2221: Lục Kiếm Hành Giả
+2222: Bạch Liên Tiên Nữ
+2223: Sơn Lâm Đao Tướng
+2224: Hắc Mộc Tiểu Tướng
+2225: Ngọc Lan Tiên Tử
+2226: Tử Bào Công Tử
+2227: Hắc Tử Sát Thủ
+2228: Tử Long Ma Quân
+2229: Tử Dực Yêu Nữ
+2230: Tử Liên Tiên Nữ
+2231: Tử Linh Đồng Tử
+2232: Tử Giáp Hộ Pháp
+2233: Ngân Tử Tiên Tử
+2234: Tử Y Nữ Vương
+2235: Huyền Lam Thích Khách
+2236: Tử Vũ Kiếm Nữ
+2237: Tử Kim Thiên Sư
+2238: Ngân Nguyệt Pháp Sư
+2239: Mặc Y Ma Pháp
+2240: Tử Ảnh Ma Nữ
+2241: Kim Y Thiếu Nữ
+2242: Ngọc Y Trượng Sư
+2243: Kim Bào Kiếm Chủ
+2244: Hoàng Ngọc Đồng Tử
+2245: Hoàng Hoa Công Chúa
+2246: Kim Điệp Tiên Nữ
+2247: Kim Dực Thần Tướng
+2248: Kim Giáp Thiên Sư
+2249: Kim Quang Tiên Quân
+2250: Bạch Kim Thánh Nữ
+2251: Bạch Hạc Tiên Sư
+2252: Ngân Kim Kiếm Tiên
+2253: Kim Vân Kiếm Nữ
+2254: Tử Kim Tiên Nữ
+2255: Kim Nón Hành Giả
+2256: Ngọc Thố Thiếu Nữ
+2257: Hắc Trư Đại Tướng
+2258: Song Đao Sơn Tặc
+2259: Lam Miêu Thiếu Nữ
+2260: Tử Hồ Vũ Nữ
+2261: Xích Giáp Quyền Vương
+2262: Hoàng Y Tiểu Đạo
+2263: Bạch Y Quyền Sĩ
+2264: Lục Nón Tiểu Đồng
+2265: Thanh Y Học Sĩ
+2266: Bạch Lam Du Nữ
+2267: Hắc Ảnh Kiếm Sĩ
+2268: Lam Phong Thiếu Hiệp
+2269: Hồng Khăn Tiểu Nữ
+2270: Ngân Phát Song Kiếm
+2271: Lục Phong Thiếu Niên
+2272: Cam Vân Tiểu Thư
+2273: Tokisaki Kurumi
+2274: Cam Y Thiếu Nữ
+2275: Lục Bì Tiểu Quái
+2276: Xích Giáp Tiểu Binh
+2277: Lam Kim Thiết Vệ
+2278: Pháo Đài Maple 
+2279: Hỏa Châu Đồng Tử
+2280: Kim Dực Thiết Giáp
+2281: Bích Phát Linh Nữ
+2282: Lam Y Nữ Sinh
+2283: Tử Phát Chiến Nữ
+2284: Băng Lam Quyền Sư
+2285: Hắc Hồng Võ Nữ
+2286: Hỏa Thương Kiếm Nữ
+2287: Kim Phát Tiểu Hiệp
+2288: Xích Giáp Sư Vương
+2289: Ngân Phát Lôi Sư
+2290: Lam Giáp Tiểu Tướng
+2291: Hồng Nón Phù Thủy
+2292: Xích Phát Tiểu Kiếm
+2293: Kim Phong Kiếm Khách
+2294: Xích Phát Du Nữ
+2295: Thanh Nón Pháp Sư
+2296: Hỏa Hồng Kiếm Nữ
+2297: Hồng Y Ngọc Nữ
+2298: Hồng Phát Linh Đồng
+2299: Lam Phát Băng Nữ
+2300: Ngân Phát Quyền Vương
+2301: Hỏa Giáp Chiến Vương
+2302: Hắc Y Kiếm Nữ
+2303: Hắc Phát Võ Sĩ
+2304: Tử Dực Song Bím
+2305: Hỏa Giác Ma Tướng
+2306: Hoàng Y Siêu Quyền
+2307: Lam Phát Đao Khách
+2308: Lam Hoa Linh Nữ
+2309: Hắc Giáp Pháo Thủ
+2310: Lục Y Kiếm Nữ
+2311: Lam Hồng Nhẫn Giả
+2312: Xích Phát Cung Nữ
+2313: Tử Y Tiểu Pháp
+2314: Hỏa Quyền Chiến Sĩ
+2315: Bạch Hồng Công Chúa
+2316: Hoàng Lam Tiểu Hiệp
+2317: Bạch Vũ Thiên Nữ
+2318: Hắc Kim Ngự Sư
+2319: Hồng Phát Kiếm Nữ
+2320: Kim Giáp Hầu Vương
+2321: Bạch Khăn Kim Tướng
+2322: Ngân Dực Linh Đồng
+2323: Tử Dực Thần Sứ
+2324: Lam Ngân Kiếm Tướng
+2325: Hoàng Y Pháp Nữ
+2326: Xích Diễm Anh Linh
+2327: Song Bím Nguyệt Nữ
+2328: Lam Dực Thiên Sứ
+2329: Bạch Dực Thánh Nữ
+2330: Kim Thuẫn Chiến Nữ
+2331: Hồng Dực Thiên Sứ
+2332: Lục Giáp Dị Thú
+2333: Hắc Dực Kiếm Vương
+2334: Thanh Linh Kiếm Sĩ
+2335: Tử Miêu Thần Sứ
+2336: Xích Phát Hắc Kiếm
+2337: Bạch Nón Trảm Đao
+2338: Hắc Ảnh Sát Thủ
+2339: Tử Y Lãng Kiếm
+2340: Kim Phát Đoản Kiếm
+2341: Hồng Giáp Thương Nữ
+2342: Cốt Vương Ma Pháp
+2343: Kim Phát Hắc Võ
+2344: Ngân Phát Bạch Võ
+2345: Xích Phát Hỏa Vương
+2346: Tử Kim Linh Kiếm
+2347: Ngân Phát Huyết Dực
+2348: Tử Y Ma Hậu
+2349: Anilaza Dragon Ball
+2350: Android 13
+2351: Android 14
+2352: Android 15
+2353: Android 16
+2354: Android 17
+2355: Android 18
+2356: Android 19
+2357: Android 20
+2358: Android 20
+2359: Baby Vegeta
+2360: Baby Vegeta SSJ2
+2361: Beerus
+2362: Black Blue
+2363: Black Broly
+2364: Black Frieza
+2365: Black tím
+2366: Black White
+2367: Blue
+2368: Bluehead
+2369: Bố láo
+2370: Broly
+2371: Broly đầu vàng
+2372: Broly Form 2
+2373: Broly Hủy Diệt
+2374: Broly Hủy Diệt 2
+2375: Broly SSJ2
+2376: Broly tóc bạc
+2377: Broly tóc đen
+2378: Broly tóc đỏ
+2379: Broly tóc xanh lá
+2380: Bulma bãi biển
+2381: Bulma Halloween
+2382: Bulma Halloween 2
+2383: Bulma Kimono
+2384: Bulma Nhật Bình
+2385: Bulma Noel
+2386: Bulma Rabbit
+2387: Buu Mập
+2388: Buuhan
+2389: Captain Ginyu
+2390: Cell Bọ Hung
+2391: Cell Bọ Hung 2
+2392: Cell Bọ Hung 3
+2393: Cell đỏ
+2394: Cell đỏ 2
+2395: Cell trắng
+2396: Cui
+2397: Cumber
+2398: Cumber tóc trắng
+2399: Cumber tóc vàng
+2400: Dabura
+2401: Dodoria
+2402: Dokkan
+2403: Dyspo
+2404: Frieza Cấp 3
+2405: Ninja Áo Tím
+2406: Frieza Cấp 2
+2407: Frieza Cấp 1
+2408: Fu
+2409: Gamma 1
+2410: Gamma 2
+2411: Gogeta
+2412: Gogeta Broly
+2413: Goku God SSJ 3
+2414: Gogeta SSJ5 tóc tím
+2415: Gogeta tóc vàng
+2416: Gogeta tóc xanh
+2417: Gohan đầu vàng
+2418: Gohan Hủy Diệt
+2419: Gohan SSJ1
+2420: Goku
+2421: Black Goku Sose 3
+2422: Goku đầu vàng
+2423: Goku Hủy Diệt
+2424: Black Goku
+2425: Black Goku Rose
+2426: Goku Sơn Tinh
+2427: Goku SSJ5
+2428: Goku SSJ5 tóc đen
+2429: Goku SSJ5 tóc đỏ
+2430: Goku SSJ5 White
+2431: Goku Thủy Tinh
+2432: Goku trắng
+2433: Golden Frieza
+2434: Gomah
+2435: Gogeta Base
+2436: Guldo
+2437: Hearts 2
+2438: Hit
+2439: Jeice
+2440: Jiren
+2441: Jiren Max
+2442: Kefla
+2443: Kefla Broly
+2444: Kunshi
+2445: Liquiir
+2446: Li Shenron
+2447: Majin Buu 1
+2448: Majin Buu 2
+2449: Monster Carrot
+2450: Moro
+2451: Namek
+2452: Namek 2.1
+2453: Namek 3
+2454: Namek God
+2455: Namek Hủy Diệt
+2456: Namek Skin 2
+2457: Namek vàng
+2458: Namek vàng 2
+2459: Piccolo Orange 1
+2460: Pui Pui
+2461: Recoome
+2462: Redhead
+2463: Số 4
+2464: Sói xanh 1
+2465: Son Goku trắng
+2466: Super Android 13.1
+2467: Tao Pai Pai
+2468: Uub
+2469: Uub 1
+2470: Vegeta
+2471: Vegeta bãi biển
+2472: Vegeta đầu vàng
+2473: Vegeta Hủy Diệt
+2474: Vegeta SSJ2
+2475: Vegeta Whis
+2476: Vegito
+2477: Vegito Vô Cực
+2478: Vermoud
+2479: Whis
+2480: Xicor
+2481: Yamcha
+2482: Zarbon
+2483: Zeno
+2484: Khỉ vàng
+2485: Khỉ trắng
+2486: Khỉ Oozaru
+2487: Boa Hancock
+2488: Búa Đục Lỗ
+2489: Bùa Hút Đồ Boss
+2490: Hộp Quà Noel
+2491: Bông Tuyết
+2492: Chuông Noel
+2493: Dây Kim Tuyến
+2494: Chìa Khóa Noel
+2495: Ngôi Sao Noel
+2496: Mảnh Nghệ Nhân Giáng Sinh
