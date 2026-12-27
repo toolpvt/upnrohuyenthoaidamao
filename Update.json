@@ -1,0 +1,26 @@
+{
+  "Version": "1.0",
+  "Notification": "Fix lỗi boss",
+  "Update": [
+    {
+      "Name": "TOOLPVT.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnrohuyenthoaidamao/main/TOOLPVT.exe",
+      "Path": "\\"
+    },
+    {
+      "Name": "TOOL_UPSM.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnrohuyenthoaidamao/main/TOOL_UPSM.exe",
+      "Path": "\\"
+    },
+    {
+      "Name": "iditem.txt",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnrohuyenthoaidamao/main/iditem.txt",
+      "Path": "\\"
+    },
+    {
+      "Name": "mapid.txt",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnrohuyenthoaidamao/main/mapid.txt",
+      "Path": "\\"
+    }
+  ]
+}
